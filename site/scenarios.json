@@ -1,0 +1,318 @@
+[
+  {
+    "id": "studio",
+    "title": "Studio sprint",
+    "subtitle": "Fictional creative workshop",
+    "rooms": [
+      {
+        "id": "ink",
+        "title": "Ink table",
+        "features": [
+          "paper"
+        ]
+      },
+      {
+        "id": "lamp",
+        "title": "Lamp room",
+        "features": [
+          "screen",
+          "paper"
+        ]
+      },
+      {
+        "id": "quiet",
+        "title": "Quiet nook",
+        "features": [
+          "quiet"
+        ]
+      }
+    ],
+    "slots": [
+      {
+        "id": "a",
+        "title": "Block A",
+        "break": false
+      },
+      {
+        "id": "rest",
+        "title": "Pause",
+        "break": true
+      },
+      {
+        "id": "b",
+        "title": "Block B",
+        "break": false
+      }
+    ],
+    "sessions": [
+      {
+        "id": "brief",
+        "title": "Concept brief",
+        "track": "design",
+        "requires": [
+          "screen"
+        ],
+        "allowed": [
+          "a"
+        ],
+        "priority": 4
+      },
+      {
+        "id": "paper",
+        "title": "Paper prototypes",
+        "track": "design",
+        "requires": [
+          "paper"
+        ],
+        "allowed": [
+          "a",
+          "b"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "review",
+        "title": "Quiet review",
+        "track": "design",
+        "requires": [
+          "quiet"
+        ],
+        "allowed": [
+          "b"
+        ],
+        "priority": 3
+      },
+      {
+        "id": "demo",
+        "title": "Show & tell",
+        "track": "build",
+        "requires": [
+          "screen"
+        ],
+        "allowed": [
+          "b"
+        ],
+        "priority": 4
+      },
+      {
+        "id": "sketch",
+        "title": "Sketch relay",
+        "track": "build",
+        "requires": [
+          "paper"
+        ],
+        "allowed": [
+          "a",
+          "b"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "notes",
+        "title": "Notes circle",
+        "track": "reflect",
+        "requires": [
+          "quiet"
+        ],
+        "allowed": [
+          "a",
+          "b"
+        ],
+        "priority": 2
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "title": "Library lab",
+    "subtitle": "Fictional public-ideas workshop",
+    "rooms": [
+      {
+        "id": "folio",
+        "title": "Folio table",
+        "features": [
+          "paper",
+          "quiet"
+        ]
+      },
+      {
+        "id": "beam",
+        "title": "Beam desk",
+        "features": [
+          "screen"
+        ]
+      }
+    ],
+    "slots": [
+      {
+        "id": "a",
+        "title": "Block A",
+        "break": false
+      },
+      {
+        "id": "b",
+        "title": "Block B",
+        "break": false
+      },
+      {
+        "id": "rest",
+        "title": "Pause",
+        "break": true
+      },
+      {
+        "id": "c",
+        "title": "Block C",
+        "break": false
+      }
+    ],
+    "sessions": [
+      {
+        "id": "read",
+        "title": "Reading prompts",
+        "track": "story",
+        "requires": [
+          "quiet"
+        ],
+        "allowed": [
+          "a",
+          "b"
+        ],
+        "priority": 3
+      },
+      {
+        "id": "outline",
+        "title": "Story outline",
+        "track": "story",
+        "requires": [
+          "paper"
+        ],
+        "allowed": [
+          "b",
+          "c"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "demo",
+        "title": "Prototype demo",
+        "track": "make",
+        "requires": [
+          "screen"
+        ],
+        "allowed": [
+          "b",
+          "c"
+        ],
+        "priority": 4
+      },
+      {
+        "id": "cards",
+        "title": "Prompt cards",
+        "track": "make",
+        "requires": [
+          "paper"
+        ],
+        "allowed": [
+          "a",
+          "b"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "intro",
+        "title": "Opening slides",
+        "track": "reflect",
+        "requires": [
+          "screen"
+        ],
+        "allowed": [
+          "a"
+        ],
+        "priority": 3
+      },
+      {
+        "id": "review",
+        "title": "Reflection circle",
+        "track": "reflect",
+        "requires": [
+          "quiet"
+        ],
+        "allowed": [
+          "c"
+        ],
+        "priority": 4
+      }
+    ]
+  },
+  {
+    "id": "crossing",
+    "title": "Crossing signals",
+    "subtitle": "Fictional one-block objective trade-off",
+    "rooms": [
+      {
+        "id": "projector",
+        "title": "Projector table",
+        "features": [
+          "screen"
+        ]
+      },
+      {
+        "id": "bench",
+        "title": "Card bench",
+        "features": [
+          "paper"
+        ]
+      }
+    ],
+    "slots": [
+      {
+        "id": "a",
+        "title": "Block A",
+        "break": false
+      },
+      {
+        "id": "rest",
+        "title": "Pause",
+        "break": true
+      }
+    ],
+    "sessions": [
+      {
+        "id": "feature",
+        "title": "Feature demo",
+        "track": "make",
+        "requires": [
+          "screen"
+        ],
+        "allowed": [
+          "a"
+        ],
+        "priority": 4
+      },
+      {
+        "id": "cards",
+        "title": "Card sketch",
+        "track": "make",
+        "requires": [
+          "paper"
+        ],
+        "allowed": [
+          "a"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "slides",
+        "title": "Slide outline",
+        "track": "design",
+        "requires": [
+          "screen"
+        ],
+        "allowed": [
+          "a"
+        ],
+        "priority": 1
+      }
+    ]
+  }
+]
