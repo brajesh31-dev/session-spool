@@ -1,0 +1,10 @@
+name: Model or documentation concern
+description: Suggest a precise correction to a toy constraint or explanation.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Constraint, affected fixture, and proposed correction
+      description: Include an independently calculated expected outcome if applicable.
+    validations:
+      required: true
