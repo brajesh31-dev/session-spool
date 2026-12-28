@@ -60,3 +60,7 @@ Independent concept inspired by the public [New York City Hackathon Guide — De
 - [Rights notice](NOTICE.md)
 
 There is no account, data collection, storage, booking or external submission. All state is temporary. This is a source preview, not a licensing or registry action.
+
+## Verified source preview
+
+[Live interactive application](https://brajesh31-dev.github.io/session-spool/) · [Pages and hosted browser verification](https://github.com/brajesh31-dev/session-spool/actions/runs/52265296610) · [CodeQL](https://github.com/brajesh31-dev/session-spool/actions/runs/52265296534). Both hosted checks passed at source commit `3c1eb89b6178dc52ae6657d124df8998094a8fe8`. Ten exact public resources matched, including the home URL and custom 404; an unknown route returned actual HTTP 404. Independent live interaction confirmed the Crossing signals transition (two sessions/two points → one session/four points), lock, refused disable of the locked room and undo. All four security alert lists were empty.
