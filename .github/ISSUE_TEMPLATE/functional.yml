@@ -1,0 +1,16 @@
+name: Functional issue
+description: Describe a reproducible fictional allocation problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Scenario, locks, disabled rooms and objective
+      description: Fictional example only; no private event details.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed schedule
+    validations:
+      required: true
