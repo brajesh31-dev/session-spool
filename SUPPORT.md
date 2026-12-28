@@ -1,0 +1,3 @@
+# Support
+
+To report a model problem give the fictional scenario, disabled room tokens, active locks, comparison objective, expected and actual count/priority and reproduction steps. For responsive issues give browser version, viewport and reduced-motion preference. Do not include actual event plans, private participants, room bookings, location data or credentials. Before reporting, read the [model guide](docs/MODEL.md) for constraint details and [testing guide](docs/TESTING.md) for retry or objective questions. Security concerns should follow [security guidance](SECURITY.md). This preview offers no operational event planning service or support guarantee.
